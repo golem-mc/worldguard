@@ -6,7 +6,7 @@ require (
 	github.com/golem-mc/golem v0.2.0
 	github.com/golem-mc/vault v0.1.0
 	github.com/golem-mc/worldedit v0.1.0
-	github.com/google/pprof v0.0.0-20261211003111-86669d442c0a
+	github.com/google/pprof v0.0.0-20261211224611-a146631e369a
 	github.com/google/uuid v1.6.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
