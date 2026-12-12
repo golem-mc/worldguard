@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.1](https://github.com/golem-mc/worldguard/compare/v0.1.0...v0.1.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update github.com/google/pprof digest to 4b15199 ([#56](https://github.com/golem-mc/worldguard/issues/56)) ([01d1bcc](https://github.com/golem-mc/worldguard/commit/01d1bcc1492a75d888c44b5aad37ece1556efa97))
+* **deps:** update github.com/google/pprof digest to 5fc685c ([#58](https://github.com/golem-mc/worldguard/issues/58)) ([ce6115d](https://github.com/golem-mc/worldguard/commit/ce6115d0d386d6dcb8a3973901a0e2868d1566d9))
+* **deps:** update github.com/google/pprof digest to 86669d4 ([#61](https://github.com/golem-mc/worldguard/issues/61)) ([14172bf](https://github.com/golem-mc/worldguard/commit/14172bf222a37bcae74fcb23fba1db3f161a91e6))
+* **deps:** update github.com/google/pprof digest to a146631 ([#62](https://github.com/golem-mc/worldguard/issues/62)) ([8375fb4](https://github.com/golem-mc/worldguard/commit/8375fb49f42d945abe094ea434f6f822a075602a))
+* **deps:** update golem-mc modules ([#49](https://github.com/golem-mc/worldguard/issues/49)) ([d759068](https://github.com/golem-mc/worldguard/commit/d759068862ae79ce2ee8ba869970949eed02c523))
+* **deps:** update golem-mc modules to v0.1.0 ([#52](https://github.com/golem-mc/worldguard/issues/52)) ([772e4fc](https://github.com/golem-mc/worldguard/commit/772e4fc5bf84ee161ab9e40cb7d9110112794641))
+* **deps:** update module github.com/golem-mc/golem to v0.2.0 ([#54](https://github.com/golem-mc/worldguard/issues/54)) ([3c9b098](https://github.com/golem-mc/worldguard/commit/3c9b098181b0db4e27cb2078eded9f63a5a40b4d))
+
 ## 0.1.0 (2026-11-21)
 
 
